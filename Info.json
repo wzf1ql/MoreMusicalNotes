@@ -1,0 +1,7 @@
+{
+    "Id": "TestMod",
+    "DisplayName": "Test Mod",
+    "Author": "norisoup",
+    "Version": "1.0.0",
+    "EntryMothod": "TestMod.Main.Load"
+}
